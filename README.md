@@ -12,4 +12,20 @@
 6. URL of your deployed application as a link.
 >https://transactions-api-limc1-91c782b83b2c.herokuapp.com/
 7. Screenshots of Postman making requests to your deployed application
-8. Screenshotds
+## Postman GET
+![Postman GET](<images/Postman GET.png>)
+## Postman POST
+![Postman POST](<images/Postman POST.png>)
+## Postman GET transactions
+![Postman GET transactions](<images/Postman GET transactions.png>)
+## Postman GET id
+![Postman GET id](<images/Postman GET id.png>)
+## Postman GET date
+![Postman GET date](<images/Postman GET date.png>)
+## Postman GET date range
+![Postman GET date range](<images/Postman GET date range.png>)
+## Postman GET nickname
+![Postman GET nickname](<images/Postman GET nickname.png>)
+8. Screenshots
+## App transactions
+![App transactions](<images/App transactions.png>)
